@@ -1,0 +1,123 @@
+{
+  "Actions": {
+    "rows": 36,
+    "cols": 21,
+    "header": [
+      "Action ID",
+      "Action/动作",
+      "类别",
+      "优先级",
+      "适用形态",
+      "控制方式",
+      "控制范围",
+      "启动要求（仅动作相关）",
+      "退出要求（仅动作相关）",
+      "用户可中断",
+      "中断处理（仅可中断项填写）",
+      "失败/异常去向",
+      "推荐切换方式",
+      "关联需求",
+      "备注",
+      "分组",
+      "状态",
+      "调用方",
+      "终端/锁存",
+      "来源",
+      "关键参数（需求清单 V0.83）"
+    ]
+  },
+  "Routes": {
+    "rows": 88,
+    "cols": 16,
+    "header": [
+      "edge_id",
+      "from",
+      "to",
+      "event",
+      "kind",
+      "initiator",
+      "source_exit",
+      "target_entry",
+      "edge_guard",
+      "profile_id",
+      "timeout",
+      "rejection",
+      "failure",
+      "context",
+      "status",
+      "source"
+    ]
+  },
+  "Profiles": {
+    "rows": 7,
+    "cols": 5,
+    "header": [
+      "profile_id",
+      "name",
+      "operation",
+      "parameters",
+      "constraints"
+    ]
+  },
+  "RecoveryRules": {
+    "rows": 5,
+    "cols": 9,
+    "header": [
+      "rule_id",
+      "sources",
+      "to",
+      "event",
+      "guard",
+      "profile_id",
+      "status",
+      "source",
+      "context"
+    ]
+  },
+  "Dependencies": {
+    "rows": 7,
+    "cols": 5,
+    "header": [
+      "action",
+      "depends_on",
+      "kind",
+      "condition",
+      "status"
+    ]
+  },
+  "Scenarios": {
+    "rows": 8,
+    "cols": 5,
+    "header": [
+      "scenario_id",
+      "name",
+      "edge_ids",
+      "note",
+      "status"
+    ]
+  },
+  "OpenIssues": {
+    "rows": 13,
+    "cols": 4,
+    "header": [
+      "issue_id",
+      "priority",
+      "subject",
+      "detail"
+    ]
+  },
+  "V1.3原路由": {
+    "rows": 27,
+    "cols": 8,
+    "header": [
+      "路由ID",
+      "源Action/状态",
+      "触发/调用意图",
+      "大脑请求或小脑内部调用序列",
+      "目标Action/状态",
+      "完成/接管判据",
+      "异常分支",
+      "说明"
+    ]
+  }
+}
