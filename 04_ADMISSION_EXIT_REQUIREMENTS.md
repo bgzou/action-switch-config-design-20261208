@@ -256,6 +256,8 @@ evidence: "..."        # 验证方法/需求编号
 
 ## 10. 运行时接口/状态（配置要被谁消费）
 
+> 以下是"上层软件实现准入准出/切换"必须消费或暴露的**最小契约**，不是框架内部架构设计；不要据此展开模块划分、线程/进程或类结构。
+
 至少定义：
 
 - 准入服务：`request(edge_id, context, initiator) → accepted|rejected|waiting(reason)|admitted(plan)`；

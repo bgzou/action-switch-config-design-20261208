@@ -22,7 +22,7 @@
 | 5 | TransitionSpec | 字段表；from/to/event/kind/initiator/source_exit/target_entry/edge_guard/profile/timeout/rejection/failure/context/status/source 的映射；示例 13 条边（见 §4） |
 | 6 | ProfileSpec | 7 个 Profile 的参数 schema、准入/退出/完成/失败、适用/不适用、保证/不保证；一张"Profile × 场景"矩阵 |
 | 7 | Guard/Signal | 信号目录；谓词 AST；单位/新鲜度/迟滞/去抖；pending 结构；至少 6 个条件集示例；自然语言→谓词的迁移规则 |
-| 8 | 准入准出状态机 | 状态/事件/超时/取消/幂等；G0–G7 门与聚合；等待/拒绝/未知；时序图（50 Hz 策略 × 200 Hz RT）；所有权/epoch/单写者；switch_ready |
+| 8 | 准入准出状态机 | 状态/事件/超时/取消/幂等；G0–G7 门与聚合；等待/拒绝/未知；**配置需要声明的周期/交接时刻约束**（50 Hz 策略 × 200 Hz RT 只作为约束示例，不设计调度器）；所有权/epoch/单写者；switch_ready |
 | 9 | 恢复/安全规则 | 展开 vs 运行时规则；重叠选择/优先级/互斥；ABORT/COMPLETE；DAMPING/PASSIVE；构建期检测 |
 | 10 | 配置生成与校验 | Excel→配置字段映射；新增 Sheet/列；`build.py` 改动；JSON Schema；错误码表；负向测试；diff/round-trip |
 | 11 | 示例包 | 完整示例（至少覆盖 §4）；至少 10 个坏配置及预期错误；"新增边/动作"checklist |

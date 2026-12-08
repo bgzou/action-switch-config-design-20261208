@@ -112,8 +112,9 @@
 
 ## 5. 交付边界
 
+- **定位**：本任务是**运控软件架构的输入规格**，不是运控软件架构本身。你输出的是"上层软件（框架/Runner/PolicyManager）实现准入准出与策略切换时必须遵守的配置契约、行为语义、接口/hook 要求、校验规则"，供框架团队实现；**不设计模块划分、线程/进程、类结构、Runner/PolicyManager 内部实现**，也不设计训练/导航/感知/业务编排。
 - 你设计的是**配置契约 + 切换/准入准出行为**，不是框架 C++ 实现，不是训练算法，不是导航/感知/业务编排。
-- 框架团队会基于 `roboparty_deploy` 实现加载器、Registry、Graph、PolicyManager、TransitionController、JointMux、OutputGuard。你只需说明"框架必须提供哪些 hook、配置字段如何被消费、失败如何上报"。
+- 框架团队会基于 `roboparty_deploy` 实现加载器、Registry、Graph、PolicyManager、TransitionController、JointMux、OutputGuard。你只需说明"框架必须提供哪些 hook、配置字段如何被消费、失败如何上报"，不要展开这些组件的内部架构。
 - Excel 是唯一设计数据源；运行时配置必须能由 `build.py` 从 Excel 生成（允许新增 Sheet/列，但要说明迁移和校验）。不要把运行时配置变成第二份手工维护的事实源。
 - 最终由本地 Agent 实施：它需要你的 schema、字段表、示例、映射规则、校验规则、错误码和实施清单，而不是只有原则。
 
