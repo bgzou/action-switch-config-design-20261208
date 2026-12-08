@@ -158,6 +158,8 @@ ActionSpec、TransitionSpec、ProfileSpec、GuardSet/PredicateSpec、SignalSpec�
 
 ## 6. 输出协议
 
+**不要先问问题**：信息不足时做最合理假设并标注 `[假设]`/`pending`/`UNKNOWN`，把需要用户裁决的项放进"待决清单"，不要停下来等回答。
+
 1. 优先在 Canvas/文件中生成 HTML + `design_package/` 供下载。
 2. 若不能：按 `PART1_START/END`（HTML head + 0–7 章）、`PART2_START/END`（8–12 章）、`PART3_START/END`（13–14 章 + YAML/Schema）输出。
 3. 仍超长：先给 0–8 章 + 核心 YAML，明确说剩余下一轮；不要静默截断。
